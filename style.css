@@ -1,0 +1,51 @@
+body {
+    color: #1f1f1f;
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+}
+
+header {
+    font: 13px "DM Sans";
+    border-bottom: 1px solid #d2c7c7;
+    padding-bottom: 15px;
+}
+
+
+section {
+    padding:50px;
+    border-bottom: 1px solid #d2c7c7;
+}
+
+.page {
+    margin: auto;
+}
+
+h1 {
+    font-size: 44px;
+    font-weight: 450;
+}
+
+h2 {
+    color: #4d4946;
+    font-weight: 400;
+}
+
+
+.doors {
+    display: flex;
+    border-bottom: 1px solid #d2c7c7;
+    padding-bottom: 15px;
+    max-width: 760px;
+}
+
+.door-number-one {
+    margin-left: 93px;
+}
+
+.door-number-two {
+    margin-left: 204px;
+}
+
+.door-number-three {
+    margin-left: 204px;
+}
