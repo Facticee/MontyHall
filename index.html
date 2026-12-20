@@ -45,18 +45,18 @@
 
     <div class="questions">
         <p>What would you choose?</p>
-        <button>Stay</button>
-        <button>Switch to other Door</button>
+        <button id="stay" onclick="selectStay()">Stay</button>
+        <button id="switch" onclick="selectSwitch()">Switch to other Door</button>
     </div>
 
 
     <div class="questions">
         <p>What do you think are the odds of winning for each remaining door?</p>
 
-        <button>1/3</button>
-        <button>50/50</button>
-        <button>Different</button>
-        <button>How would I know</button>
+        <button id="drittel" onclick="selectDrittel()">1/3</button>
+        <button id="halb" onclick="selectHalb()">50/50</button>
+        <button id="different" onclick="selectDifferent()">Different</button>
+        <button id="idk" onclick="selectIdk()">How would I know</button>
     </div>
 
 </section>
@@ -161,6 +161,35 @@
 </div>
 
 <script>
+
+    function selectStay() {
+        document.getElementById("stay").classList.toggle("active");
+    }
+
+    function selectSwitch() {
+        document.getElementById("switch").classList.toggle("active");
+    }
+
+    function selectDrittel() {
+        document.getElementById("drittel").classList.toggle("active");
+    }
+
+    function selectHalb() {
+        document.getElementById("halb").classList.toggle("active");
+    }
+
+    function selectDifferent() {
+        document.getElementById("different").classList.toggle("active");
+    }
+
+    function selectIdk() {
+        document.getElementById("idk").classList.toggle("active");
+    }
+
+
+
+
+
 
     let gewählt = 0;
 
