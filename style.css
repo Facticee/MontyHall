@@ -17,7 +17,9 @@ section {
 }
 
 .page {
-    margin: auto;
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 20px;
 }
 
 h1 {
@@ -33,8 +35,6 @@ h2 {
 
 .doors {
     display: flex;
-    border-bottom: 1px solid #d2c7c7;
-    padding-bottom: 15px;
     max-width: 760px;
 }
 
@@ -48,4 +48,29 @@ h2 {
 
 .door-number-three {
     margin-left: 204px;
+}
+
+button {
+    border: 1px solid #d4d0c9;
+    background: transparent;
+    padding: 11px 16px;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+button:hover {
+    background-color: #f1ede7;
+    border-color: #bdb9b1;
+}
+
+button:active {
+    background-color: #1f1f1f;
+    border-color: #1f1f1f;
+    color: white;
+}
+
+.questions {
+    padding: 20px;
+    margin: 35px;
+    border-top: 1px solid #d2c7c7;
 }
