@@ -29,6 +29,7 @@
 
     <br>
 
+
     <img src="icons8-tür-96(1).svg" style="width: 250px; height: auto;">
     <img src="icons8-tür-96(1).svg" style="width: 250px; height: auto;">
     <img src="icons8-tür-96(1).svg" style="width: 250px; height: auto;">
@@ -132,11 +133,87 @@
 
         <h1>Try it once yourself</h1>
 
+        <h2 style="font-size: 22px">Choose a Door. After that the Host opens a Goat-Door. Then decide: stay or switch </h2>
+
+        <div class="door-background">
+        <img src="icons8-tür-96(1).svg" id="tür1" style="width: 250px; height: auto;" onclick="wähleTür1()">
+        <img src="icons8-tür-96(1).svg" id="tür2" style="width: 250px; height: auto;" onclick="wähleTür2()">
+        <img src="icons8-tür-96(1).svg" id="tür3" style="width: 250px; height: auto;" onclick="wähleTür3()">
+
+        <div class="doors">
+            <div class="door-number-one">Door 1</div>
+            <div class="door-number-two">Door 2</div>
+            <div class="door-number-three">Door 3</div>
+        </div>
+
+            <p id="text" class="anzeige">Choose a Door</p>
+            <p align="center">Arrangement will stay the same after restart</p>
+
+            <div class="anzeige-buttons">
+            <button onclick="bleiben()">Stay</button>
+            <button onclick="wechseln()">Switch</button>
+            <button onclick="neustart()">Restart</button>
+        </div>
+
+        </div>
+
     </section>
-
-
-
 </div>
+
+<script>
+
+    let gewählt = 0;
+
+    function wähleTür1() {
+        if (gewählt != 0) return;
+
+        gewählt = 1;
+        document.getElementById("tür3").src = "goat.svg";
+    }
+
+    function wähleTür2() {
+        if (gewählt != 0) return;
+
+        gewählt = 2;
+        document.getElementById("tür1").src = "goat.svg";
+    }
+
+    function wähleTür3() {
+        if (gewählt != 0) return;
+
+        gewählt = 3;
+        document.getElementById("tür1").src = "goat.svg";
+    }
+
+    function bleiben() {
+        if (gewählt == 0) return;
+        document.getElementById("tür2").src = "icons8-sportwagen-48.svg";
+        if (gewählt == 2) {
+            document.getElementById("text").innerHTML = "Win!";
+        } else {
+            document.getElementById("text").innerHTML = "Loss!";
+        }
+    }
+
+    function wechseln() {
+        if (gewählt == 0) return;
+        document.getElementById("tür2").src = "icons8-sportwagen-48.svg";
+        if (gewählt == 2) {
+            document.getElementById("text").innerHTML = "Loss!";
+        } else {
+            document.getElementById("text").innerHTML = "Win!";
+        }
+    }
+        function neustart() {
+            gewählt = 0;
+            document.getElementById("tür1").src = "icons8-tür-96(1).svg";;
+            document.getElementById("tür2").src = "icons8-tür-96(1).svg";
+            document.getElementById("tür3").src = "icons8-tür-96(1).svg";
+            document.getElementById("text").innerHTML = "Choose a Door";
+        }
+
+
+</script>
 
 </body>
 

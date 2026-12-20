@@ -67,7 +67,7 @@ button {
 
 button:hover {
     background-color: #f1ede7;
-    border-color: #bdb9b1;
+    border-color: #999999;
 }
 
 button:active {
@@ -88,4 +88,24 @@ button:active {
     margin: 30px;
     border-radius: 5px;
     max-width: 700px;
+}
+
+.door-background {
+    background-color: #efeeea;
+    padding: 30px 25px;
+    margin: 30px;
+    border-radius: 5px;
+    max-width: 800px;
+}
+
+.anzeige {
+    margin-left: 300px;
+    padding: 5px 15px;
+    font-weight: 800;
+    font-size: 18px;
+}
+
+.anzeige-buttons {
+    margin-left: 260px;
+    font-weight: 500;
 }
