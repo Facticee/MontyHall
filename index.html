@@ -198,6 +198,12 @@
 
         <div class="conclusion">
             <p>Under the rules of the Monty Hall problem, switching is the better way: a 2/3 chance of winning when switching, compared to 1/3 when staying.</p>
+            <p>This means: Right answers would be: "Switch Doors" and "Different" </p>
+
+            <br>
+
+            <p style="font-weight: 650;">Your answer: <span id="userAnswer"></span></p>
+            <p style="font-weight: 650;">Your answer: <span id="userAnswer2"></span></p>
         </div>
 
     </section>
@@ -242,29 +248,43 @@
     }
 
 
+
+
+
     function selectStay() {
         document.getElementById("stay").classList.toggle("active");
+        document.getElementById("userAnswer").textContent = "Stay at Door";
     }
 
     function selectSwitch() {
         document.getElementById("switch").classList.toggle("active");
+        document.getElementById("userAnswer").textContent = "Switch Doors";
     }
 
     function selectDrittel() {
         document.getElementById("drittel").classList.toggle("active");
+        document.getElementById("userAnswer2").textContent = "1/3";
     }
 
     function selectHalb() {
         document.getElementById("halb").classList.toggle("active");
+        document.getElementById("userAnswer2").textContent = "50/50";
     }
 
     function selectDifferent() {
         document.getElementById("different").classList.toggle("active");
+        document.getElementById("userAnswer2").textContent = "Different";
     }
 
     function selectIdk() {
         document.getElementById("idk").classList.toggle("active");
+        document.getElementById("userAnswer2").textContent = "How would I know";
     }
+
+
+
+
+
 
 
     let gewählt = 0;
