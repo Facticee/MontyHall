@@ -115,3 +115,12 @@ button.active {
     margin-left: 260px;
     font-weight: 500;
 }
+
+.simulate-button {
+    margin-left: 40px;
+}
+
+.result {
+    margin-top: 33px;
+    font-weight: 650;
+}
