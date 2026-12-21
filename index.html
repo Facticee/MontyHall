@@ -158,9 +158,69 @@
         </div>
 
     </section>
+
+
+    <section>
+
+        <h1>Simulation</h1>
+
+        <p>Number of Rounds: <span id="anzahl">-</span> </p>
+        <input type="range" id="slider-anzahl" min="0" max="1000" step="10" value="500">
+
+        <button onclick="simuliere()">Simulate</button>
+
+        <p> Stay won: <span id="bleiben">-</span></p>
+        <p> Switch won: <span id="wechseln">-</span></p>
+
+
+    </section>
+
+
 </div>
 
+
+
+
 <script>
+
+
+    const slider = document.getElementById("slider-anzahl");
+
+    slider.addEventListener("input", () => {
+        anzahl.textContent = slider.value;
+    })
+
+    function simuliere() {
+        let runden = slider.value;
+
+        let bleibenGewinnAnzahl = 0;
+        let wechselGewinnAnzahl = 0;
+
+        while (runden > 0) {
+            let auto = Math.floor(Math.random() * 3);
+            let ersteWahl = Math.floor(Math.random() * 3);
+
+            if (ersteWahl == auto) {
+                bleibenGewinnAnzahl = bleibenGewinnAnzahl + 1;
+            }
+
+            else {
+                wechselGewinnAnzahl = wechselGewinnAnzahl + 1;
+            }
+
+            runden = runden - 1;
+
+        }
+
+        document.getElementById("bleiben").innerHTML = bleibenGewinnAnzahl;
+        document.getElementById("wechseln").innerHTML = wechselGewinnAnzahl;
+
+
+    }
+
+
+
+
 
     function selectStay() {
         document.getElementById("stay").classList.toggle("active");
